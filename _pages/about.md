@@ -7,15 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-Hello, I'm Pam Cai – an Arnold O. Beckman Postdoctoral Fellow in the [Tirrell Lab](https://pme.uchicago.edu/group/tirrell-lab) at the University of Chicago Pritzker School of Molecular Engineering, where my focus is on synthesizing sustainable polymer materials from biopolymers by leveraging polyelectrolyte complexation. I successfully defended my Ph.D. in Chemical Engineering at Stanford University in May 2023. During my Ph.D., I worked with [Professor Andrew Spakowitz](https://web.stanford.edu/~ajspakow/) and [Professor Sarah Heilshorn](https://web.stanford.edu/group/heilshorn/), focusing on using polymer physics models to gain fundamental insight into biomaterial development and biological fluid physics. Prior to starting my Ph.D., I completed a B.S. in Chemical Engineering at MIT.  
+Hello, I'm Pam Cai! I'm a scientist interested in applying fundamental physical principles to challenging problems in materials science and biology. My research spans theoretical and computational modeling, polymer synthesis, and experimental materials development, with a focus on connecting fundamental understanding to the design of new materials and technologies.
 
-Besides <a href="research">research</a>, I am also very dedicated to STEM outreach and have been a part of many mentoring organizations with missions to help women and underrepresented minorities to gain access to resources they need to succeed, including [Minds Matter](https://mindsmatternyc.org) in New York City and [Future Advancers for Science and Technology (FAST)](https://fast.stanford.edu) at Stanford. I am especially passionate about introducing more students to the field of chemical engineering, which I think gives a great skillset to tackle most modern engineering challenges.
+I'm currently a Senior Scientist at Until Labs in South San Francisco, CA, where I lead research efforts to discover and develop novel non-colligative cryoprotective agents, including antifreeze proteins and synthetic polymers. Our goal is to enable long-term cryopreservation of transplantable organs, a technological challenge with the potential to dramatically expand access to lifesaving organ transplants.
 
-For fun, I love to play music (check out my <a href="portfolio">Portfolio</a> page!), bake, run, and explore the outdoors! 
+I received my Ph.D. in Chemical Engineering from Stanford University in 2023, working with [Professor Andrew Spakowitz](https://web.stanford.edu/~ajspakow/) and [Professor Sarah Heilshorn](https://web.stanford.edu/group/heilshorn/). My doctoral research used theoretical and computational polymer physics to investigate the behavior of biomaterials and complex biological fluids. Following my Ph.D., I was an Arnold O. Beckman Postdoctoral Fellow in the [Tirrell Lab](https://pme.uchicago.edu/group/tirrell-lab) at the University of Chicago's Pritzker School of Molecular Engineering, where I developed sustainable polymer materials from biopolymers through polyelectrolyte complexation. Prior to Stanford, I earned my B.S. in Chemical Engineering from MIT.
+
+Beyond [research](research), I'm passionate about STEM education and mentorship, particularly expanding opportunities for women and students from underrepresented backgrounds. I've been involved with organizations including [Minds Matter](https://mindsmatternyc.org) in New York City and [Future Advancers for Science and Technology (FAST)](https://fast.stanford.edu) at Stanford. I'm especially enthusiastic about introducing students to chemical engineering and the versatile problem-solving skills it provides.
+
+Outside of science, I love playing music (check out my [Portfolio](portfolio)!), baking, running, and exploring the outdoors! 
 
 ## Notable Highlights
 
-* May '24 - Our manuscript on the biophysical effect of filamentous bacteriophages on antibiotic tolerance is out in <i>Science Advances</i>!
+* Jul '25 - Paper on fully recyclable and biodegradable plastics from natural sources is out in <i>ACS Applied Materials & Interfaces</i>!
+* May '24 - Manuscript on the biophysical effect of filamentous bacteriophages on antibiotic tolerance is out in <i>Science Advances</i>!
 * Apr '24 - Selected as a 2024 Arnold O. Beckman Postdoctoral Fellow
 * Mar '24 - Received [ACS Global Outstanding Student Award](https://pmsedivision.org/2024/04/2024-global-student-and-mentor-award-announced/) from PMSE
 * Mar '23 - Won the prestigious [Frank J. Padden, Jr. Award](https://engage.aps.org/dpoly/honors/prizes-awards/frank-padden-award) for Excellence in Polymer Physics Research from APS DPOLY

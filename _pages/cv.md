@@ -9,4 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-You can download a PDF copy of my CV [here](/files/CV_04172024.pdf).
+You can download a PDF copy of my CV [here](/files/Resume_PCai_112426.pdf).
